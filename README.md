@@ -25,7 +25,6 @@ Software Engineering Student at PUC Minas
 
 ## 🎯 Current Goals:
 
-## 🎯 Current Goals
 
 - Build real-world software projects
 - Strengthen my knowledge in Software Engineering
